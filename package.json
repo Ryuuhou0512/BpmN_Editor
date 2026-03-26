@@ -1,0 +1,5 @@
+{
+  "dependencies": {
+    "camunda-bpmn-moddle": "^7.0.1"
+  }
+}

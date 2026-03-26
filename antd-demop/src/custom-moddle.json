@@ -1,0 +1,238 @@
+{
+  "name": "BPM Custom Moddle",
+  "uri": "http://bpmn.io/schema/bpmn-custom", 
+  "prefix": "BPM", 
+  "xml": {
+    "tagAlias": "lowerCase"
+  },
+  "types": [
+    {
+      "name": "FlowNodeCustomExtension", 
+      "isAbstract": true,
+      "extends": [
+        "bpmn:FlowElement" 
+      ],
+      "properties": [
+        {
+          "name": "SID", 
+          "isAttr": true,         
+          "type": "String"
+        },
+        {
+          "name": "FlowId", 
+          "isAttr": true,         
+          "type": "String"
+        },
+        {
+          "name": "FlowNodeType", 
+          "isAttr": true,         
+          "type": "String"
+        },
+        {
+          "name": "FlowNodeName", 
+          "isAttr": true,         
+          "type": "String"
+        },
+        {
+          "name":"FlowNodePreviousNodeId",
+          "isAttr":true,
+          "type":"String"
+        },
+        {
+          "name": "FlowNodeNextNodeId", 
+          "isAttr": true,        
+          "type": "String"        
+        },
+        {
+          "name": "FlowNodeRejectNodeId", 
+          "isAttr": true,        
+          "type": "String"        
+        },
+        {
+          "name": "FlowNodeHight", 
+          "isAttr": true,        
+          "type": "String"    
+        },
+        {
+          "name": "FlowNodeWidth", 
+          "isAttr": true,        
+          "type": "String"    
+        },
+        {
+          "name":"FlowNodeRePreNodeId",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"UsingFormId",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"FlowSubFlowId",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"NullProcess",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowTakeback",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowCancel",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowDefineReNode",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowTransfer",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowAgent",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowAdd",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowInform",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowBatch",
+          "isAttr": true,        
+          "type": "String" 
+        },        
+        {
+          "name":"InformType",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"RejectMode",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"TakebackMode",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"UseParameter",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+
+        {
+          "name":"ParameterColID",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"ParameterReferValue",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        
+        {
+          "name":"SignBaseNode",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"ProgressType",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"ApproveCase",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"ApprovePercent",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        
+        {
+          "name":"DisplayColSql",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"DisplayColConSql",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"NodePage",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"DispSeq",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"ToolTip",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"IsDisplay",
+          "isAttr": true,        
+          "type": "String" 
+        },
+
+        {
+          "name":"AllowAfterSign",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AllowAgentCompany",
+          "isAttr": true,        
+          "type": "String" 
+        },
+        {
+          "name":"AgentCompanyDefault",
+          "isAttr": true,        
+          "type": "String" 
+        }
+      ]
+    }
+  ]
+}
