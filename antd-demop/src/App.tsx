@@ -22,6 +22,8 @@ const App = () => {
   // 為了方便閱讀，我們把 translator 簡寫為 t
   const t = translator
 
+    //這是用來測試branch 用的的的的
+
 
   return (
     // 🌟 4. 使用 .Provider 並將最新的 t 傳入 value
